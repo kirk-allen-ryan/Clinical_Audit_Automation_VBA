@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="330" viewBox="0 0 1280 330" role="img" aria-labelledby="title desc"><title id="title">One dose, two flags</title><desc id="desc">A prior assessment was 79 minutes old. No next assessment was found. Discharge was seven minutes after the dose.</desc>
+<rect x="-10" y="-10" width="1300" height="1620" rx="10" fill="#F3F6F8" stroke="none" stroke-width="1.5"/>
+<rect x="-10" y="-10" width="1300" height="340" rx="10" fill="#0B2237" stroke="none" stroke-width="1.5"/>
+<text x="52" y="52" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#67EDCE">AUDIT.BOT    /    INPATIENT NURSING                                      </text>
+<text x="915" y="52" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#BFD5E3">SAMPLE CASE     /     ITEM 57</text>
+<text x="48" y="134" font-family="Arial, sans-serif" font-size="65" font-weight="700" text-anchor="start" fill="#FFFFFF">One dose. Two flags. One review.</text>
+<text x="52" y="181" font-family="Arial, sans-serif" font-size="29" font-weight="400" text-anchor="start" fill="#FFFFFF">The prior score was 79 minutes old. No follow-up appeared before discharge.</text>
+<polyline fill="none" stroke="#648296" stroke-width="2.5" points="160,262 1110,262"/>
+<text x="195" y="242" font-family="Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#8BD1FF">13:19</text>
+<circle cx="195" cy="262" r="10" fill="#8BD1FF"/>
+<text x="195" y="303" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#FFFFFF">FLACC pain score: 0</text>
+<text x="640" y="242" font-family="Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">14:38</text>
+<circle cx="640" cy="262" r="10" fill="#FFFFFF"/>
+<text x="640" y="303" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#FFFFFF">Oral oxycodone</text>
+<text x="1085" y="242" font-family="Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#FFB48C">14:45</text>
+<circle cx="1085" cy="262" r="10" fill="#FFB48C"/>
+<text x="1085" y="303" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#FFFFFF">Discharge</text>
+<rect x="357" y="245" width="120" height="34" rx="10" fill="#203F56" stroke="none" stroke-width="1.5"/>
+<text x="417" y="269" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#FFFFFF">79 MIN</text>
+<rect x="804" y="245" width="120" height="34" rx="10" fill="#203F56" stroke="none" stroke-width="1.5"/>
+<text x="864" y="269" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#FFFFFF">7 MIN</text>
+</svg>

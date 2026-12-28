@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="2000" viewBox="0 0 1280 2000" role="img" aria-labelledby="title desc"><title id="title">How did one dose trigger both flags?</title><desc id="desc">The score rose from 3 to 5. The next score was charted 181 minutes after the dose, 106 minutes past the screening threshold.</desc>
+<rect x="-10" y="-10" width="1300" height="2020" rx="10" fill="#F3F6F8" stroke="none" stroke-width="1.5"/>
+<rect x="-10" y="-10" width="1300" height="610" rx="10" fill="#0B2237" stroke="none" stroke-width="1.5"/>
+<text x="48" y="47" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#67EDCE">AUDIT.BOT    /    REVIEW ITEM 16</text>
+<text x="925" y="47" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#BFD5E3">PRECOMBINE    /    ROW 87</text>
+<text x="48" y="113" font-family="Arial, sans-serif" font-size="52" font-weight="700" text-anchor="start" fill="#FFFFFF">How did one dose trigger both flags?</text>
+<rect x="48" y="148" width="538" height="322" rx="10" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="48" y="148" width="538" height="55" rx="10" fill="#E3F2FF" stroke="none" stroke-width="1.5"/>
+<text x="69" y="184" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#0A5E9B">SCHEDULE FLAG    /    F24</text>
+<text x="69" y="238" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#102D43">[PRF]</text>
+<text x="69" y="271" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#102D43">The follow-up pain assessment charted after</text>
+<text x="69" y="304" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#102D43">Oral oxycoDONE charted @ 04/01/23</text>
+<text x="69" y="337" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#102D43">07:51:00 was 106 minutes late.</text>
+<text x="69" y="370" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#102D43">The Verbal Analog Pain Score [0-10] was due</text>
+<text x="69" y="403" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#102D43">within 75min (60-policy + 15-grace period)</text>
+<text x="69" y="436" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#102D43">but was not charted until 04/01/23 10:52:00</text>
+<rect x="694" y="148" width="538" height="322" rx="10" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="694" y="148" width="538" height="55" rx="10" fill="#FFEBDE" stroke="none" stroke-width="1.5"/>
+<text x="715" y="184" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#A03C16">EFFECTIVENESS FLAG    /    G24</text>
+<text x="715" y="238" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#102D43">The Verbal Analog Pain Score [0-10] charted</text>
+<text x="715" y="271" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#102D43">at 04/01/23 07:30:00 = 3</text>
+<text x="715" y="304" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#102D43">The Verbal Analog Pain Score [0-10] charted</text>
+<text x="715" y="337" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#102D43">at 04/01/23 10:52:00 = 5</text>
+<text x="715" y="370" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#102D43">The Oral oxycoDONE given at 04/01/23</text>
+<text x="715" y="403" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#102D43">07:51:00 was ineffective.</text>
+<text x="715" y="436" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#102D43">[Narc]</text>
+<text x="640" y="320" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#67EDCE">AND</text>
+<text x="48" y="517" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#FFFFFF">Original wording, staff name omitted. The late score alone cannot establish that the drug was ineffective.</text>
+<text x="48" y="567" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#BFD5E3">S–AN     /     3 context fields     •     15 checks     •     3 categories     •     1 filter</text>
+<text x="48" y="644" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#006B66">01    /    READ THE ENCOUNTER HISTORY</text>
+<rect x="48" y="666" width="384" height="118" rx="10" fill="#FFFFFF" stroke="#CCD9E3" stroke-width="1.5"/>
+<text x="66" y="698" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#006B66">S    /    CARRY_PRN</text>
+<text x="66" y="736" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#102D43">B1   •   Oral dose at 07:51</text>
+<text x="66" y="765" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">From P87 on the current row</text>
+<rect x="448" y="666" width="384" height="118" rx="10" fill="#FFFFFF" stroke="#CCD9E3" stroke-width="1.5"/>
+<text x="466" y="698" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#006B66">T    /    CARRY_SCORE</text>
+<text x="466" y="736" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#102D43">D3   •   Score 3 at 07:30</text>
+<text x="466" y="765" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">From Q86 via T86</text>
+<rect x="848" y="666" width="384" height="118" rx="10" fill="#FFFFFF" stroke="#CCD9E3" stroke-width="1.5"/>
+<text x="866" y="698" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#006B66">U    /    CARRY_INF</text>
+<text x="866" y="736" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#102D43">Blank   •   No infusion</text>
+<text x="866" y="765" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">No prior infusion ID to carry</text>
+<text x="48" y="830" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#006B66">02    /    EVALUATE THE RULES IN PARALLEL</text>
+<text x="48" y="866" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#344F61">Only AE and AG return text. The other checks leave their output cells blank.</text>
+<rect x="48" y="893" width="1074" height="55" rx="10" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<text x="60" y="928" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#344F61">V–Z</text>
+<text x="154" y="928" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#344F61">IRF1–5</text>
+<text x="265" y="928" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#344F61">Infusion checks</text>
+<text x="610" y="928" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#344F61">R87 is blank. This row records a dose.</text>
+<rect x="48" y="954" width="1074" height="55" rx="10" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<text x="60" y="989" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#344F61">AA</text>
+<text x="154" y="989" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#344F61">PRF1</text>
+<text x="265" y="989" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#344F61">Prior score too old?</text>
+<text x="610" y="989" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#344F61">No. 07:51 minus 07:30 = 21 min.</text>
+<rect x="48" y="1015" width="1074" height="55" rx="10" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<text x="60" y="1050" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#344F61">AB</text>
+<text x="154" y="1050" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#344F61">PRF2</text>
+<text x="265" y="1050" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#344F61">Missing prior IV score?</text>
+<text x="610" y="1050" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#344F61">B1 is oral and D3 exists.</text>
+<rect x="48" y="1076" width="1074" height="55" rx="10" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<text x="60" y="1111" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#344F61">AC</text>
+<text x="154" y="1111" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#344F61">PRF3</text>
+<text x="265" y="1111" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#344F61">Incomplete assessment?</text>
+<text x="610" y="1111" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#344F61">No output. Wrong lookup field.*</text>
+<rect x="48" y="1137" width="1074" height="55" rx="10" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<text x="60" y="1172" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#344F61">AD</text>
+<text x="154" y="1172" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#344F61">PRF4</text>
+<text x="265" y="1172" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#344F61">Late IV follow-up?</text>
+<text x="610" y="1172" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#344F61">B1 is outside the IV branch.</text>
+<rect x="48" y="1198" width="1074" height="55" rx="10" fill="#E3F2FF" stroke="none" stroke-width="1.5"/>
+<text x="60" y="1233" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#0A5E9B">AE</text>
+<text x="154" y="1233" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#0A5E9B">PRF5</text>
+<text x="265" y="1233" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#0A5E9B">Late non-IV follow-up?</text>
+<text x="610" y="1233" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#0A5E9B">YES    181 min &gt; 75 min. Late by 106 min.</text>
+<rect x="48" y="1259" width="1074" height="55" rx="10" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<text x="60" y="1294" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#344F61">AF</text>
+<text x="154" y="1294" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#344F61">PRF6</text>
+<text x="265" y="1294" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#344F61">Missing follow-up?</text>
+<text x="610" y="1294" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#344F61">No. D4 exists at 10:52.</text>
+<rect x="48" y="1320" width="1074" height="55" rx="10" fill="#FFEBDE" stroke="none" stroke-width="1.5"/>
+<text x="60" y="1355" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#A03C16">AG</text>
+<text x="154" y="1355" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#A03C16">PRF7</text>
+<text x="265" y="1355" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#A03C16">Insufficient improvement?</text>
+<text x="610" y="1355" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#A03C16">YES    3 − 5 = −2, below one point.</text>
+<rect x="48" y="1381" width="1074" height="55" rx="10" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<text x="60" y="1416" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#344F61">AH–AJ</text>
+<text x="154" y="1416" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#344F61">SRF1–3</text>
+<text x="265" y="1416" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#344F61">Score interval checks</text>
+<text x="610" y="1416" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#344F61">Q87 is blank. This is not a score row.</text>
+<polyline fill="none" stroke="#0A5E9B" stroke-width="2.5" points="1122,1225 1199,1225"/>
+<circle cx="1120" cy="1225" r="5" fill="#0A5E9B"/>
+<polyline fill="none" stroke="#0A5E9B" stroke-width="2.5" points="1199,1225 1199,1614"/>
+<polyline fill="none" stroke="#0A5E9B" stroke-width="2.5" points="1199,1614 1042,1614"/>
+<polygon fill="#0A5E9B" points="1042,1614 1051.5460109764542,1619.4656815162812 1051.5460109764542,1608.5343184837188"/>
+<polyline fill="none" stroke="#A03C16" stroke-width="2.5" points="1122,1347 1150,1347"/>
+<circle cx="1120" cy="1347" r="5" fill="#A03C16"/>
+<polyline fill="none" stroke="#A03C16" stroke-width="2.5" points="1150,1347 1150,1682"/>
+<polyline fill="none" stroke="#A03C16" stroke-width="2.5" points="1150,1682 1042,1682"/>
+<polygon fill="#A03C16" points="1042,1682 1051.5460109764542,1687.4656815162812 1051.5460109764542,1676.5343184837188"/>
+<text x="48" y="1487" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#006B66">03    /    COLLECT THE MESSAGES</text>
+<rect x="48" y="1517" width="993" height="58" rx="10" fill="#FFFFFF" stroke="#344F61" stroke-width="1.5"/>
+<text x="68" y="1554" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#344F61">AK   /   COMP</text>
+<text x="311" y="1554" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#344F61">W + X + Z + AB + AC + AF</text>
+<text x="810" y="1554" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#344F61">Blank       →    E24</text>
+<rect x="48" y="1585" width="993" height="58" rx="10" fill="#FFFFFF" stroke="#0A5E9B" stroke-width="1.5"/>
+<text x="68" y="1622" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#0A5E9B">AL   /   TIMING</text>
+<text x="311" y="1622" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#344F61">V + Y + AA + AD + AE + AH + AI + AJ</text>
+<text x="810" y="1622" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#0A5E9B">AE only    →    F24</text>
+<rect x="48" y="1653" width="993" height="58" rx="10" fill="#FFFFFF" stroke="#A03C16" stroke-width="1.5"/>
+<text x="68" y="1690" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#A03C16">AM   /   EFF</text>
+<text x="311" y="1690" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#344F61">AG</text>
+<text x="810" y="1690" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#A03C16">AG only    →    G24</text>
+<polyline fill="none" stroke="#006B66" stroke-width="2.5" points="544,1712 544,1744"/>
+<polygon fill="#006B66" points="544,1744 549.465681516281,1734.4539890235458 538.534318483719,1734.4539890235458"/>
+<rect x="48" y="1745" width="1184" height="103" rx="10" fill="#0B2237" stroke="none" stroke-width="1.5"/>
+<text x="70" y="1785" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#67EDCE">AN   /   ANY = 1</text>
+<text x="330" y="1785" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#FFFFFF">LEN(AK) &gt; 1   OR   LEN(AL) &gt; 1   OR   LEN(AM) &gt; 1</text>
+<text x="70" y="1824" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#FFFFFF">Two categories contain text. The export keeps one row. The supervisor sees both findings.</text>
+<text x="48" y="1892" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">*  AC reads score 3 in column 21. Column 22 holds PARTIAL. The blank in AC does not establish completeness.</text>
+<text x="48" y="1927" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">The plus signs denote joined messages. A blank can reflect an inapplicable check or a failed lookup.</text>
+<text x="48" y="1962" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">Saved sample   /   PRN 24   •   SCORES 1002 and 1013   •   PRECOMBINE 87   •   DATA2 and REVIEW 24</text>
+</svg>

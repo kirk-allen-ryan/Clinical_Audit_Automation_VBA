@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1600" viewBox="0 0 1280 1600" role="img" aria-labelledby="title desc"><title id="title">One dose. Two findings. Can we trust both?</title><desc id="desc">The score rose from 3 to 5. The next score was charted 181 minutes after the dose, 106 minutes past the screening threshold.</desc>
+<rect x="-10" y="-10" width="1300" height="1620" rx="10" fill="#F3F6F8" stroke="none" stroke-width="1.5"/>
+<rect x="-10" y="-10" width="1300" height="340" rx="10" fill="#0B2237" stroke="none" stroke-width="1.5"/>
+<text x="48" y="50" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#67EDCE">AUDIT.BOT    /    INPATIENT NURSING</text>
+<text x="915" y="50" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#BFD5E3">SAMPLE CASE     /     ITEM 16</text>
+<text x="48" y="128" font-family="Arial, sans-serif" font-size="54" font-weight="700" text-anchor="start" fill="#FFFFFF">One dose. Two findings. Can we trust both?</text>
+<text x="48" y="178" font-family="Arial, sans-serif" font-size="30" font-weight="400" text-anchor="start" fill="#FFFFFF">The next pain score was higher. It was also 106 minutes late.</text>
+<polyline fill="none" stroke="#648296" stroke-width="2.5" points="160,262 1110,262"/>
+<text x="195" y="242" font-family="Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#8BD1FF">07:30</text>
+<circle cx="195" cy="262" r="10" fill="#8BD1FF"/>
+<text x="195" y="303" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#FFFFFF">Verbal pain score 3</text>
+<text x="640" y="242" font-family="Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">07:51</text>
+<circle cx="640" cy="262" r="10" fill="#FFFFFF"/>
+<text x="640" y="303" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#FFFFFF">Oral oxycodone</text>
+<text x="1085" y="242" font-family="Arial, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#FFB48C">10:52</text>
+<circle cx="1085" cy="262" r="10" fill="#FFB48C"/>
+<text x="1085" y="303" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#FFFFFF">Verbal pain score 5</text>
+<rect x="357" y="245" width="120" height="34" rx="10" fill="#203F56" stroke="none" stroke-width="1.5"/>
+<text x="417" y="269" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#FFFFFF">21 MIN</text>
+<rect x="804" y="245" width="120" height="34" rx="10" fill="#203F56" stroke="none" stroke-width="1.5"/>
+<text x="864" y="269" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#FFFFFF">181 MIN</text>
+<text x="48" y="375" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#006B66">01    /    PRECOMBINE   •   ROW 87</text>
+<text x="827" y="375" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#344F61">01 APR 2023    /    SYNTHETIC DATA</text>
+<rect x="48" y="397" width="1184" height="114" rx="10" fill="#FFFFFF" stroke="#CDD9E2" stroke-width="1.5"/>
+<text x="245" y="440" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#102D43">S   /   Current dose</text>
+<text x="245" y="480" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#344F61">B1    First non-IV dose</text>
+<text x="640" y="440" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#102D43">T   /   Last score</text>
+<text x="640" y="480" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#344F61">D3    Carried from row 86</text>
+<text x="1035" y="440" font-family="Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#102D43">U   /   Infusion</text>
+<text x="1035" y="480" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#344F61">Blank    No infusion in context</text>
+<polyline fill="none" stroke="#D1DEE6" stroke-width="2.5" points="442,418 442,490"/>
+<polyline fill="none" stroke="#D1DEE6" stroke-width="2.5" points="838,418 838,490"/>
+<polyline fill="none" stroke="#006B66" stroke-width="2.5" points="640,512 640,540"/>
+<polygon fill="#006B66" points="640,540 645.465681516281,530.4539890235459 634.534318483719,530.4539890235459"/>
+<rect x="48" y="542" width="1184" height="88" rx="10" fill="#102D43" stroke="none" stroke-width="1.5"/>
+<text x="640" y="577" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#FFFFFF">Which checks apply to this event?</text>
+<text x="640" y="611" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#FFFFFF">P has a dose ID. Q and R are blank. Run PRN checks AA–AG. Skip infusion and gap checks.</text>
+<polyline fill="none" stroke="#0A5E9B" stroke-width="2.5" points="334,630 334,673"/>
+<polygon fill="#0A5E9B" points="334,673 339.4656815162811,663.4539890235459 328.5343184837189,663.4539890235459"/>
+<rect x="48" y="674" width="572" height="364" rx="10" fill="#FFFFFF" stroke="#CCD9E3" stroke-width="1.5"/>
+<rect x="48" y="674" width="572" height="54" rx="10" fill="#E3F2FF" stroke="none" stroke-width="1.5"/>
+<text x="334" y="710" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#0A5E9B">BEFORE   /   AA  ·  PRF1</text>
+<polyline fill="none" stroke="#0A5E9B" stroke-width="2.5" points="82,761 82,923"/>
+<polyline fill="none" stroke="#A03C16" stroke-width="2.5" points="946,630 946,673"/>
+<polygon fill="#A03C16" points="946,673 951.465681516281,663.4539890235459 940.534318483719,663.4539890235459"/>
+<rect x="660" y="674" width="572" height="364" rx="10" fill="#FFFFFF" stroke="#CCD9E3" stroke-width="1.5"/>
+<rect x="660" y="674" width="572" height="54" rx="10" fill="#FFEBDE" stroke="none" stroke-width="1.5"/>
+<text x="946" y="710" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#A03C16">AFTER   /   AF  ·  PRF6</text>
+<polyline fill="none" stroke="#A03C16" stroke-width="2.5" points="694,761 694,923"/>
+<rect x="48" y="674" width="572" height="54" rx="10" fill="#E3F2FF" stroke="none" stroke-width="1.5"/>
+<text x="334" y="710" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#0A5E9B">SCHEDULE    /    AE  ·  PRF5</text>
+<circle cx="82" cy="762" r="8" fill="#0A5E9B"/>
+<text x="106" y="771" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#102D43">Does the non-IV rule apply?</text>
+<text x="106" y="803" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#344F61">Yes. P87 identifies dose B1.</text>
+<circle cx="82" cy="841" r="8" fill="#0A5E9B"/>
+<text x="106" y="850" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#102D43">When was the next score recorded?</text>
+<text x="106" y="882" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#344F61">D4 at 10:52, 181 minutes after the dose.</text>
+<circle cx="82" cy="920" r="8" fill="#0A5E9B"/>
+<text x="106" y="929" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#102D43">More than 75 minutes?</text>
+<text x="106" y="961" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#344F61">Yes. 181 − (60 + 15) = 106 minutes late.</text>
+<rect x="60" y="979" width="548" height="48" rx="10" fill="#0A5E9B" stroke="none" stroke-width="1.5"/>
+<text x="334" y="1011" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#FFFFFF">AL   /   TIMING    →    106 minutes late</text>
+<polyline fill="none" stroke="#0A5E9B" stroke-width="2.5" points="334,1038 334,1070 528,1070"/>
+<polygon fill="#0A5E9B" points="528,1070 518.4539890235459,1064.5343184837188 518.4539890235459,1075.4656815162812"/>
+<rect x="660" y="674" width="572" height="54" rx="10" fill="#FFEBDE" stroke="none" stroke-width="1.5"/>
+<text x="946" y="710" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#A03C16">EFFECTIVENESS    /    AG  ·  PRF7</text>
+<circle cx="694" cy="762" r="8" fill="#A03C16"/>
+<text x="718" y="771" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#102D43">Is there an eligible baseline?</text>
+<text x="718" y="803" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#344F61">Yes. D3 at 07:30 has a nonzero score of 3.</text>
+<circle cx="694" cy="841" r="8" fill="#A03C16"/>
+<text x="718" y="850" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#102D43">Does the next score follow the dose?</text>
+<text x="718" y="882" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#344F61">Yes. D4 at 10:52 has a score of 5.</text>
+<circle cx="694" cy="920" r="8" fill="#A03C16"/>
+<text x="718" y="929" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#102D43">Is improvement below one point?</text>
+<text x="718" y="961" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#344F61">Yes. 3 − 5 = −2. The score rose.</text>
+<rect x="672" y="979" width="548" height="48" rx="10" fill="#A03C16" stroke="none" stroke-width="1.5"/>
+<text x="946" y="1011" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#FFFFFF">AM   /   EFF    →    No recorded improvement</text>
+<polyline fill="none" stroke="#A03C16" stroke-width="2.5" points="946,1038 946,1070 752,1070"/>
+<polygon fill="#A03C16" points="752,1070 761.5460109764541,1075.4656815162812 761.5460109764541,1064.5343184837188"/>
+<rect x="529" y="1047" width="222" height="48" rx="10" fill="#006B66" stroke="none" stroke-width="1.5"/>
+<text x="640" y="1079" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#FFFFFF">AN   /   ANY = 1</text>
+<polyline fill="none" stroke="#006B66" stroke-width="2.5" points="640,1096 640,1121"/>
+<polygon fill="#006B66" points="640,1121 645.465681516281,1111.4539890235458 634.534318483719,1111.4539890235458"/>
+<rect x="48" y="1122" width="1184" height="154" rx="10" fill="#FFFFFF" stroke="#CDD9E2" stroke-width="1.5"/>
+<text x="69" y="1160" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#006B66">02    /    SUPERVISOR REVIEW</text>
+<text x="803" y="1160" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#344F61">REVIEW   •   ROW 24   /   ITEM 16</text>
+<text x="247" y="1209" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#344F61">E24   /   Completion</text>
+<text x="247" y="1247" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#102D43">No flag</text>
+<text x="640" y="1209" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#0A5E9B">F24   /   Schedule</text>
+<text x="640" y="1247" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#102D43">106 minutes late</text>
+<text x="1033" y="1209" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#A03C16">G24   /   Effectiveness</text>
+<text x="1033" y="1247" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#102D43">Score rose 3 → 5</text>
+<rect x="48" y="1301" width="1184" height="214" rx="10" fill="#0B2237" stroke="none" stroke-width="1.5"/>
+<text x="79" y="1342" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#67EDCE">03    /    THE REVIEWER’S QUESTION</text>
+<text x="78" y="1394" font-family="Arial, sans-serif" font-size="39" font-weight="700" text-anchor="start" fill="#FFFFFF">What happened during those three hours?</text>
+<text x="79" y="1441" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="start" fill="#FFFFFF">The timestamps establish a delay. The next score tells us how the patient felt at 10:52.</text>
+<text x="79" y="1480" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="start" fill="#FFFFFF">It cannot tell us whether the medication relieved pain earlier in the interval.</text>
+<text x="640" y="1565" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#344F61">Saved example   /   Messages condensed. The separate completion lookup warrants review. See column AC.</text>
+</svg>

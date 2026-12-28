@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="2780" viewBox="0 0 1280 2780" role="img" aria-labelledby="title desc"><title id="title">How did the audit get 106 minutes?</title><desc id="desc">The score rose from 3 to 5. The next score was charted 181 minutes after the dose, 106 minutes past the screening threshold.</desc>
+<rect x="-10" y="-10" width="1300" height="2800" rx="10" fill="#F3F6F8" stroke="none" stroke-width="1.5"/>
+<rect x="-10" y="-10" width="1300" height="189" rx="10" fill="#0B2237" stroke="none" stroke-width="1.5"/>
+<text x="48" y="49" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#67EDCE">AUDIT.BOT    /    SCHEDULE FLAG     •     ITEM 16</text>
+<text x="920" y="49" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#BFD5E3">PRECOMBINE    /    ROW 87</text>
+<text x="48" y="125" font-family="Arial, sans-serif" font-size="58" font-weight="700" text-anchor="start" fill="#FFFFFF">How did the audit get 106 minutes?</text>
+<text x="48" y="226" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#006B66">01    /    FOLLOW THE TIMING FORMULA    •    AE87</text>
+<rect x="48" y="252" width="748" height="100" rx="10" fill="#FFFFFF" stroke="#0A5E9B" stroke-width="1.5"/>
+<text x="68" y="291" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#102D43">Does P87 contain a dose ID with B?</text>
+<text x="68" y="329" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#0A5E9B">Yes. B1 is the 07:51 oral dose.</text>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="796,302 877,302"/>
+<polygon fill="#527181" points="877,302 867.4539890235459,296.5343184837189 867.4539890235459,307.4656815162811"/>
+<rect x="879" y="267" width="353" height="70" rx="10" fill="#E1E9EF" stroke="none" stroke-width="1.5"/>
+<text x="896" y="310" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#344F61">No → return blank.</text>
+<polyline fill="none" stroke="#0A5E9B" stroke-width="2.5" points="422,352 422,383"/>
+<polygon fill="#0A5E9B" points="422,383 427.4656815162811,373.45398902354583 416.5343184837189,373.45398902354583"/>
+<rect x="48" y="383" width="748" height="100" rx="10" fill="#FFFFFF" stroke="#0A5E9B" stroke-width="1.5"/>
+<text x="68" y="422" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#102D43">Can D3 in T87 resolve to the next score?</text>
+<text x="68" y="460" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#0A5E9B">Yes. Increment 3 to 4. Look up D4 in this encounter.</text>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="796,433 877,433"/>
+<polygon fill="#527181" points="877,433 867.4539890235459,427.5343184837189 867.4539890235459,438.4656815162811"/>
+<rect x="879" y="398" width="353" height="70" rx="10" fill="#E1E9EF" stroke="none" stroke-width="1.5"/>
+<text x="896" y="441" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#344F61">Lookup error → return blank.</text>
+<polyline fill="none" stroke="#0A5E9B" stroke-width="2.5" points="422,483 422,514"/>
+<polygon fill="#0A5E9B" points="422,514 427.4656815162811,504.45398902354583 416.5343184837189,504.45398902354583"/>
+<rect x="48" y="514" width="748" height="100" rx="10" fill="#FFFFFF" stroke="#0A5E9B" stroke-width="1.5"/>
+<text x="68" y="553" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#102D43">Is the interval greater than 75 minutes?</text>
+<text x="68" y="591" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#0A5E9B">Yes. D4 at 10:52 minus 07:51 = 181 minutes.</text>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="796,564 877,564"/>
+<polygon fill="#527181" points="877,564 867.4539890235459,558.534318483719 867.4539890235459,569.465681516281"/>
+<rect x="879" y="529" width="353" height="70" rx="10" fill="#E1E9EF" stroke="none" stroke-width="1.5"/>
+<text x="896" y="572" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#344F61">No → return blank, even at 75.</text>
+<polyline fill="none" stroke="#0A5E9B" stroke-width="2.5" points="422,614 422,645"/>
+<polygon fill="#0A5E9B" points="422,645 427.4656815162811,635.4539890235459 416.5343184837189,635.4539890235459"/>
+<rect x="48" y="645" width="1184" height="91" rx="10" fill="#0A5E9B" stroke="none" stroke-width="1.5"/>
+<text x="640" y="681" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#FFFFFF">07:51 + 60 minutes + 15 minutes of grace = 09:06</text>
+<text x="640" y="716" font-family="Arial, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#FFFFFF">10:52 − 09:06 = 106 minutes late   →   AE87 writes the schedule message</text>
+<text x="48" y="792" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#006B66">02    /    CHECK ALL 22 COLUMNS    •    S THROUGH AN</text>
+<text x="48" y="832" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#344F61">Read down in worksheet order. Rules run in parallel. Blue follows timing. Orange marks the separate score finding.</text>
+<text x="48" y="870" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#344F61">N/A means the rule does not apply to this event. A blank is the saved output, not proof of compliance.</text>
+<rect x="48" y="900" width="1124" height="42" rx="10" fill="#102D43" stroke="none" stroke-width="1.5"/>
+<text x="64" y="929" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#FFFFFF">Encounter context</text>
+<rect x="48" y="947" width="1124" height="52" rx="10" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<text x="63" y="980" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#344F61">S</text>
+<text x="126" y="980" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">Is there a new PRN dose in P87?</text>
+<text x="650" y="980" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#344F61">YES</text>
+<text x="733" y="980" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">B1 replaces any earlier dose ID.</text>
+<rect x="48" y="1004" width="1124" height="52" rx="10" fill="#E3F2FF" stroke="none" stroke-width="1.5"/>
+<text x="63" y="1037" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#0A5E9B">T</text>
+<text x="126" y="1037" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#0A5E9B">Is there a new score in Q87?</text>
+<text x="650" y="1037" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#0A5E9B">NO</text>
+<text x="733" y="1037" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#0A5E9B">Same encounter. Carry D3 from T86.</text>
+<rect x="48" y="1061" width="1124" height="52" rx="10" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<text x="63" y="1094" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#344F61">U</text>
+<text x="126" y="1094" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">Is there a current or prior infusion ID?</text>
+<text x="650" y="1094" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#344F61">NO</text>
+<text x="733" y="1094" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">R87 and U86 are blank. Return blank.</text>
+<rect x="48" y="1118" width="1124" height="42" rx="10" fill="#102D43" stroke="none" stroke-width="1.5"/>
+<text x="64" y="1147" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#FFFFFF">Infusion events</text>
+<rect x="48" y="1165" width="1124" height="52" rx="10" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<text x="63" y="1198" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#344F61">V</text>
+<text x="126" y="1198" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">Infusion change or stop with prior score &gt;45 min old?</text>
+<text x="650" y="1198" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#344F61">N/A</text>
+<text x="733" y="1198" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">No infusion event. Blank.</text>
+<rect x="48" y="1222" width="1124" height="52" rx="10" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<text x="63" y="1255" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#344F61">W</text>
+<text x="126" y="1255" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">Missing score before an infusion change or stop?</text>
+<text x="650" y="1255" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#344F61">N/A</text>
+<text x="733" y="1255" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">No infusion event. Blank.</text>
+<rect x="48" y="1279" width="1124" height="52" rx="10" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<text x="63" y="1312" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#344F61">X</text>
+<text x="126" y="1312" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">Partial baseline at infusion change or stop?</text>
+<text x="650" y="1312" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#344F61">N/A</text>
+<text x="733" y="1312" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">No infusion event. Blank.</text>
+<rect x="48" y="1336" width="1124" height="52" rx="10" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<text x="63" y="1369" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#344F61">Y</text>
+<text x="126" y="1369" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">Infusion follow-up more than 75 minutes later?</text>
+<text x="650" y="1369" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#344F61">N/A</text>
+<text x="733" y="1369" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">No infusion event. Blank.</text>
+<rect x="48" y="1393" width="1124" height="52" rx="10" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<text x="63" y="1426" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#344F61">Z</text>
+<text x="126" y="1426" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">Missing follow-up for a qualifying infusion event?</text>
+<text x="650" y="1426" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#344F61">N/A</text>
+<text x="733" y="1426" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">No infusion event. Blank.</text>
+<rect x="48" y="1450" width="1124" height="42" rx="10" fill="#102D43" stroke="none" stroke-width="1.5"/>
+<text x="64" y="1479" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#FFFFFF">As-needed medication</text>
+<rect x="48" y="1497" width="1124" height="52" rx="10" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<text x="63" y="1530" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#344F61">AA</text>
+<text x="126" y="1530" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">Is the prior score more than 45 minutes old?</text>
+<text x="650" y="1530" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#344F61">NO</text>
+<text x="733" y="1530" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">07:30 to 07:51 = 21 minutes. Blank.</text>
+<rect x="48" y="1554" width="1124" height="52" rx="10" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<text x="63" y="1587" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#344F61">AB</text>
+<text x="126" y="1587" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">Missing baseline for an IV dose?</text>
+<text x="650" y="1587" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#344F61">N/A</text>
+<text x="733" y="1587" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">Oral dose. D3 also exists. Blank.</text>
+<rect x="48" y="1611" width="1124" height="52" rx="10" fill="#DCF2EC" stroke="none" stroke-width="1.5"/>
+<text x="63" y="1644" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#006B66">AC</text>
+<text x="126" y="1644" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#006B66">Does the lookup return PARTIAL?</text>
+<text x="650" y="1644" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#006B66">NO*</text>
+<text x="733" y="1644" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#006B66">Reads 3 from field 21. Returns blank.</text>
+<rect x="48" y="1668" width="1124" height="52" rx="10" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<text x="63" y="1701" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#344F61">AD</text>
+<text x="126" y="1701" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">IV follow-up more than 45 minutes later?</text>
+<text x="650" y="1701" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#344F61">N/A</text>
+<text x="733" y="1701" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">B1 is non-IV. Blank.</text>
+<rect x="48" y="1725" width="1124" height="52" rx="10" fill="#E3F2FF" stroke="none" stroke-width="1.5"/>
+<text x="63" y="1758" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#0A5E9B">AE</text>
+<text x="126" y="1758" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#0A5E9B">Non-IV follow-up more than 75 minutes later?</text>
+<text x="650" y="1758" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#0A5E9B">YES</text>
+<text x="733" y="1758" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#0A5E9B">181 − 75 = 106 min late. Emit message.</text>
+<rect x="48" y="1782" width="1124" height="52" rx="10" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<text x="63" y="1815" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#344F61">AF</text>
+<text x="126" y="1815" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">Is the follow-up missing?</text>
+<text x="650" y="1815" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#344F61">NO</text>
+<text x="733" y="1815" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">D4 exists at 10:52. Blank.</text>
+<rect x="48" y="1839" width="1124" height="52" rx="10" fill="#FFEBDE" stroke="none" stroke-width="1.5"/>
+<text x="63" y="1872" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#A03C16">AG</text>
+<text x="126" y="1872" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#A03C16">Is the score improvement below one point?</text>
+<text x="650" y="1872" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#A03C16">YES</text>
+<text x="733" y="1872" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#A03C16">3 − 5 = −2. Separate message to AM.</text>
+<rect x="48" y="1896" width="1124" height="42" rx="10" fill="#102D43" stroke="none" stroke-width="1.5"/>
+<text x="64" y="1925" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#FFFFFF">Intervals between scores</text>
+<rect x="48" y="1943" width="1124" height="52" rx="10" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<text x="63" y="1976" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#344F61">AH</text>
+<text x="126" y="1976" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">Score gap &gt;135 min during first 24 h of infusion?</text>
+<text x="650" y="1976" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#344F61">N/A</text>
+<text x="733" y="1976" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">No score or infusion on this row. Blank.</text>
+<rect x="48" y="2000" width="1124" height="52" rx="10" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<text x="63" y="2033" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#344F61">AI</text>
+<text x="126" y="2033" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">Score gap &gt;255 min after 24 h of infusion?</text>
+<text x="650" y="2033" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#344F61">N/A</text>
+<text x="733" y="2033" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">No score or infusion on this row. Blank.</text>
+<rect x="48" y="2057" width="1124" height="52" rx="10" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<text x="63" y="2090" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#344F61">AJ</text>
+<text x="126" y="2090" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">Does this score end a gap over 735 minutes?</text>
+<text x="650" y="2090" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#344F61">N/A</text>
+<text x="733" y="2090" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">Q87 is blank. No score event. Blank.</text>
+<rect x="48" y="2114" width="1124" height="42" rx="10" fill="#102D43" stroke="none" stroke-width="1.5"/>
+<text x="64" y="2143" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#FFFFFF">Category messages and review selection</text>
+<rect x="48" y="2161" width="1124" height="52" rx="10" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<text x="63" y="2194" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#344F61">AK</text>
+<text x="126" y="2194" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">Any completion text in W, X, Z, AB, AC or AF?</text>
+<text x="650" y="2194" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#344F61">NO</text>
+<text x="733" y="2194" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">All six blank. E24 stays empty.</text>
+<rect x="48" y="2218" width="1124" height="52" rx="10" fill="#E3F2FF" stroke="none" stroke-width="1.5"/>
+<text x="63" y="2251" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#0A5E9B">AL</text>
+<text x="126" y="2251" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#0A5E9B">Timing text in V, Y, AA, AD, AE, AH, AI or AJ?</text>
+<text x="650" y="2251" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#0A5E9B">YES</text>
+<text x="733" y="2251" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#0A5E9B">Only AE. Pass its message to F24.</text>
+<rect x="48" y="2275" width="1124" height="52" rx="10" fill="#FFEBDE" stroke="none" stroke-width="1.5"/>
+<text x="63" y="2308" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#A03C16">AM</text>
+<text x="126" y="2308" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#A03C16">Does AG supply an effectiveness message?</text>
+<text x="650" y="2308" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#A03C16">YES</text>
+<text x="733" y="2308" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#A03C16">Copy AG to G24 independently.</text>
+<rect x="48" y="2332" width="1124" height="52" rx="10" fill="#E3F2FF" stroke="none" stroke-width="1.5"/>
+<text x="63" y="2365" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#0A5E9B">AN</text>
+<text x="126" y="2365" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#0A5E9B">Does any category contain more than one character?</text>
+<text x="650" y="2365" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#0A5E9B">YES</text>
+<text x="733" y="2365" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#0A5E9B">AL and AM qualify. Return 1. Keep once.</text>
+<circle cx="1172" cy="1030" r="5" fill="#0A5E9B"/>
+<polyline fill="none" stroke="#0A5E9B" stroke-width="2.5" points="1172,1030 1205,1030 1205,1743 1172,1743"/>
+<polygon fill="#0A5E9B" points="1172,1743 1181.5460109764542,1748.4656815162812 1181.5460109764542,1737.5343184837188"/>
+<circle cx="1172" cy="1751" r="5" fill="#0A5E9B"/>
+<polyline fill="none" stroke="#0A5E9B" stroke-width="2.5" points="1172,1751 1205,1751 1205,2236 1172,2236"/>
+<polygon fill="#0A5E9B" points="1172,2236 1181.5460109764542,2241.465681516281 1181.5460109764542,2230.534318483719"/>
+<circle cx="1172" cy="2244" r="5" fill="#0A5E9B"/>
+<polyline fill="none" stroke="#0A5E9B" stroke-width="2.5" points="1172,2244 1205,2244 1205,2350 1172,2350"/>
+<polygon fill="#0A5E9B" points="1172,2350 1181.5460109764542,2355.465681516281 1181.5460109764542,2344.534318483719"/>
+<text x="48" y="2430" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#344F61">*  AC reads the numeric score. The status in field 22 is PARTIAL. This lookup defect leaves no completion message.</text>
+<polyline fill="none" stroke="#0A5E9B" stroke-width="2.5" points="640,2455 640,2490"/>
+<polygon fill="#0A5E9B" points="640,2490 645.465681516281,2480.453989023546 634.534318483719,2480.453989023546"/>
+<rect x="48" y="2490" width="1184" height="233" rx="10" fill="#0B2237" stroke="none" stroke-width="1.5"/>
+<text x="74" y="2532" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#67EDCE">03    /    ONE REVIEW ITEM    •    DATA2!F24   →   REVIEW!F24</text>
+<text x="74" y="2588" font-family="Arial, sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#FFFFFF">“The follow-up pain assessment charted after Oral oxycoDONE</text>
+<text x="74" y="2630" font-family="Arial, sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#FFFFFF">charted @ 04/01/23 07:51:00 was 106 minutes late.”</text>
+<text x="74" y="2688" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#BFD5E3">AL supplies the text. AN selects the row. The effectiveness message travels separately to G24.</text>
+</svg>

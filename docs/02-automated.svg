@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1740" viewBox="0 0 1320 1740" role="img" aria-labelledby="title desc"><title id="title">Pain audit decision flow</title><desc id="desc">Three inpatient streams converge in PRECOMBINE. A separate pharmacy audit checks orders against administrations.</desc><title id="title">How the work reached the nurse manager</title><desc id="desc">The workbook screened eligible events. The manager reviewed exceptions. The administrator closed the loop.</desc>
+<rect x="0" y="0" width="1320" height="1740" rx="10" fill="#F3F6F8" stroke="none" stroke-width="1.5"/>
+<text x="40" y="45" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#006B66">INPATIENT PAIN AUDIT     /     02    •    AUTOMATED SCREENING</text>
+<text x="40" y="103" font-family="Arial, sans-serif" font-size="46" font-weight="700" text-anchor="start" fill="#102D43">How the work reached the nurse manager</text>
+<text x="40" y="145" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#344F61">The workbook screened eligible events. The manager reviewed exceptions. The administrator closed the loop.</text>
+<rect x="40" y="176" width="1240" height="62" rx="10" fill="#102D43" stroke="none" stroke-width="1.5"/>
+<text x="660" y="216" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#FFFFFF">SAP / SQL extract   →   verify files, paths and run mode   →   separate pharmacy data</text>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="660,238 660,273"/>
+<polygon fill="#527181" points="660,273 665.465681516281,263.45398902354583 654.534318483719,263.45398902354583"/>
+<rect x="40" y="273" width="780" height="115" rx="10" fill="#FFFFFF" stroke="#CBD8DF" stroke-width="1.5"/>
+<text x="56" y="304" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#006B66">StaffKey    /    Who belongs in the inpatient audit?</text>
+<text x="56" y="335" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Match staff to PRN records. Keep APPLY and remove EXEMPT.</text>
+<text x="56" y="360" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Stop and log if no eligible records remain.</text>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="820,330 870,330"/>
+<polygon fill="#527181" points="870,330 860.4539890235459,324.5343184837189 860.4539890235459,335.4656815162811"/>
+<rect x="870" y="273" width="410" height="115" rx="10" fill="#FFF1DC" stroke="#CBD8DF" stroke-width="1.5"/>
+<text x="886" y="304" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#914400">PENDING    /    Pause the run</text>
+<text x="886" y="335" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Admin owns the eligibility list.</text>
+<text x="886" y="360" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Resolve missing names and rerun.</text>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="660,388 660,426"/>
+<polygon fill="#527181" points="660,426 665.465681516281,416.45398902354583 654.534318483719,416.45398902354583"/>
+<rect x="40" y="426" width="1240" height="62" rx="10" fill="#102D43" stroke="none" stroke-width="1.5"/>
+<text x="660" y="466" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#FFFFFF">Prepare the data   →   clean and sort events   →   open and load the calculation template</text>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="240,509 1080,509"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="240,509 240,530"/>
+<polygon fill="#527181" points="240,530 245.4656815162811,520.4539890235459 234.5343184837189,520.4539890235459"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="660,509 660,530"/>
+<polygon fill="#527181" points="660,530 665.465681516281,520.4539890235459 654.534318483719,520.4539890235459"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="1080,509 1080,530"/>
+<polygon fill="#527181" points="1080,530 1085.4656815162812,520.4539890235459 1074.5343184837188,520.4539890235459"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="660,488 660,509"/>
+<rect x="40" y="530" width="400" height="162" rx="10" fill="#FFFFFF" stroke="#CBD8DF" stroke-width="1.5"/>
+<text x="56" y="561" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#006B66">PRN    /    Medication doses</text>
+<text x="56" y="592" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Separate IV from other routes.</text>
+<text x="56" y="617" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Label doses in encounter order</text>
+<text x="56" y="642" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">so the checks can distinguish</text>
+<text x="56" y="667" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">successive administrations.</text>
+<rect x="460" y="530" width="400" height="162" rx="10" fill="#FFFFFF" stroke="#CBD8DF" stroke-width="1.5"/>
+<text x="476" y="561" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#006B66">SCORES    /    Assessments</text>
+<text x="476" y="592" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Use CodeKey to encode components.</text>
+<text x="476" y="617" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Group around a five-minute anchor.</text>
+<text x="476" y="642" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Test score-ending strings and keep</text>
+<text x="476" y="667" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">rows with assessment status.</text>
+<rect x="880" y="530" width="400" height="162" rx="10" fill="#FFFFFF" stroke="#CBD8DF" stroke-width="1.5"/>
+<text x="896" y="561" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#006B66">INF    /    Infusions</text>
+<text x="896" y="592" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Derive stops and label starts,</text>
+<text x="896" y="617" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">rate changes, final events and</text>
+<text x="896" y="642" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">singletons. Keep labeled events</text>
+<text x="896" y="667" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">for the combined timeline.</text>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="240,713 1080,713"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="240,692 240,713"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="660,692 660,713"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="1080,692 1080,713"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="660,713 660,734"/>
+<polygon fill="#527181" points="660,734 665.465681516281,724.4539890235459 654.534318483719,724.4539890235459"/>
+<rect x="40" y="734" width="1240" height="62" rx="10" fill="#102D43" stroke="none" stroke-width="1.5"/>
+<text x="660" y="774" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#FFFFFF">PRECOMBINE    /    Rebuild the encounter timeline in time and event order</text>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="240,796 240,834"/>
+<polygon fill="#527181" points="240,834 245.4656815162811,824.4539890235459 234.5343184837189,824.4539890235459"/>
+<rect x="40" y="834" width="400" height="126" rx="10" fill="#FFFFFF" stroke="#CBD8DF" stroke-width="1.5"/>
+<text x="56" y="865" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#64408A">S–U    /    Context</text>
+<text x="56" y="896" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Carry event context forward</text>
+<text x="56" y="921" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">within the timeline.</text>
+<rect x="460" y="834" width="400" height="126" rx="10" fill="#FFFFFF" stroke="#CBD8DF" stroke-width="1.5"/>
+<text x="476" y="865" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#64408A">V–AJ    /    Decision rules</text>
+<text x="476" y="896" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Five infusion, seven PRN and three</text>
+<text x="476" y="921" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">gap checks evaluate the sequence.</text>
+<rect x="880" y="834" width="400" height="126" rx="10" fill="#FFFFFF" stroke="#CBD8DF" stroke-width="1.5"/>
+<text x="896" y="865" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#64408A">AK–AN    /    Aggregate</text>
+<text x="896" y="896" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Group messages by category.</text>
+<text x="896" y="921" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Mark rows with any exception.</text>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="440,895 460,895"/>
+<polygon fill="#527181" points="460,895 450.45398902354583,889.534318483719 450.45398902354583,900.465681516281"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="860,895 880,895"/>
+<polygon fill="#527181" points="880,895 870.4539890235459,889.534318483719 870.4539890235459,900.465681516281"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="1080,960 1080,998"/>
+<polygon fill="#527181" points="1080,998 1085.4656815162812,988.4539890235459 1074.5343184837188,988.4539890235459"/>
+<rect x="40" y="998" width="1240" height="62" rx="10" fill="#102D43" stroke="none" stroke-width="1.5"/>
+<text x="660" y="1038" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#FFFFFF">Load flagged rows into the review template   →   assign series ID   →   log and send via Outlook</text>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="660,1060 660,1098"/>
+<polygon fill="#527181" points="660,1098 665.465681516281,1088.4539890235458 654.534318483719,1088.4539890235458"/>
+<rect x="40" y="1098" width="1240" height="121" rx="10" fill="#DCF2EC" stroke="#CBD8DF" stroke-width="1.5"/>
+<text x="56" y="1129" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#006B66">NURSE MANAGER    /    One decision at a time</text>
+<text x="56" y="1160" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Receive the workbook. Move through pending events in a fixed view. Check the chart, comment or override by category.</text>
+<text x="56" y="1185" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Save progress. The return routine checks receipt and review completion before building scores and emailing the file back.</text>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="660,1219 660,1257"/>
+<polygon fill="#527181" points="660,1257 665.465681516281,1247.4539890235458 654.534318483719,1247.4539890235458"/>
+<rect x="40" y="1257" width="1240" height="62" rx="10" fill="#102D43" stroke="none" stroke-width="1.5"/>
+<text x="660" y="1297" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#FFFFFF">CHECK-IN    /    Is the return marker present and does the Windows user match the admin?</text>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="345,1340 975,1340"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="345,1340 345,1361"/>
+<polygon fill="#527181" points="345,1361 350.4656815162811,1351.4539890235458 339.5343184837189,1351.4539890235458"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="975,1340 975,1361"/>
+<polygon fill="#527181" points="975,1361 980.465681516281,1351.4539890235458 969.534318483719,1351.4539890235458"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="660,1319 660,1340"/>
+<rect x="40" y="1361" width="610" height="114" rx="10" fill="#FFFFFF" stroke="#CBD8DF" stroke-width="1.5"/>
+<text x="56" y="1392" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#006B66">YES    /    Archive the reviewed workbook</text>
+<text x="56" y="1423" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Save the final file by series ID. Update the history link</text>
+<text x="56" y="1448" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">if a matching series is found.</text>
+<rect x="670" y="1361" width="610" height="114" rx="10" fill="#FFFFFF" stroke="#CBD8DF" stroke-width="1.5"/>
+<text x="686" y="1392" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#64408A">NO    /    Stop before filing</text>
+<text x="686" y="1423" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Display the applicable warning and exit.</text>
+<text x="686" y="1448" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">The reporting workbook remains untouched.</text>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="345,1475 345,1496 660,1496 660,1517"/>
+<polygon fill="#527181" points="660,1517 665.465681516281,1507.4539890235458 654.534318483719,1507.4539890235458"/>
+<rect x="40" y="1517" width="1240" height="95" rx="10" fill="#DCF2EC" stroke="#CBD8DF" stroke-width="1.5"/>
+<text x="56" y="1548" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#006B66">IP_COMPILED    /    Append reporting measures</text>
+<text x="56" y="1579" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Store compliance and effectiveness ratios, PRN counts, staff results and available counts of missing assessment elements.</text>
+<text x="40" y="1666" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="start" fill="#102D43">About 60 seconds of processing   •   Under one hour of manager review</text>
+<text x="40" y="1706" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">Reported monthly estimates. Extract generation was not preserved. This diagram traces the inpatient branch only.</text>
+</svg>

@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1480" viewBox="0 0 1320 1480" role="img" aria-labelledby="title desc"><title id="title">Pain audit decision flow</title><desc id="desc">Three inpatient streams converge in PRECOMBINE. A separate pharmacy audit checks orders against administrations.</desc><title id="title">How a reviewer reconstructed a day</title><desc id="desc">Two charts per day. Each chart required a comparison of records kept in different parts of the EMR.</desc>
+<rect x="0" y="0" width="1320" height="1480" rx="10" fill="#F3F6F8" stroke="none" stroke-width="1.5"/>
+<text x="40" y="45" font-family="Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#006B66">INPATIENT PAIN AUDIT     /     01    •    MANUAL SAMPLING</text>
+<text x="40" y="103" font-family="Arial, sans-serif" font-size="46" font-weight="700" text-anchor="start" fill="#102D43">How a reviewer reconstructed a day</text>
+<text x="40" y="145" font-family="Arial, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#344F61">Two charts per day. Each chart required a comparison of records kept in different parts of the EMR.</text>
+<rect x="40" y="180" width="1240" height="62" rx="10" fill="#102D43" stroke="none" stroke-width="1.5"/>
+<text x="660" y="220" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#FFFFFF">Was there anyone on the daily census?</text>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="345,263 975,263"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="345,263 345,284"/>
+<polygon fill="#527181" points="345,284 350.4656815162811,274.45398902354583 339.5343184837189,274.45398902354583"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="975,263 975,284"/>
+<polygon fill="#527181" points="975,284 980.465681516281,274.45398902354583 969.534318483719,274.45398902354583"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="660,242 660,263"/>
+<rect x="40" y="284" width="610" height="112" rx="10" fill="#FFFFFF" stroke="#CBD8DF" stroke-width="1.5"/>
+<text x="56" y="315" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#006B66">YES    /    Select two patients as randomly as possible</text>
+<text x="56" y="346" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Include surgical and nonsurgical cases across the sample.</text>
+<text x="56" y="371" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Record identifiers for chart follow-up.</text>
+<rect x="670" y="284" width="610" height="112" rx="10" fill="#FFFFFF" stroke="#CBD8DF" stroke-width="1.5"/>
+<text x="686" y="315" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#64408A">NO    /    Record a day without patients</text>
+<text x="686" y="346" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Exclude the day from the audited-day count.</text>
+<text x="686" y="371" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Resume with the next census.</text>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="345,396 345,420 660,420 660,444"/>
+<polygon fill="#527181" points="660,444 665.465681516281,434.45398902354583 654.534318483719,434.45398902354583"/>
+<rect x="40" y="444" width="1240" height="62" rx="10" fill="#102D43" stroke="none" stroke-width="1.5"/>
+<text x="660" y="484" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#FFFFFF">For each sampled chart, identify every applicable check</text>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="240,527 1080,527"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="240,527 240,548"/>
+<polygon fill="#527181" points="240,548 245.4656815162811,538.4539890235459 234.5343184837189,538.4539890235459"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="660,527 660,548"/>
+<polygon fill="#527181" points="660,548 665.465681516281,538.4539890235459 654.534318483719,538.4539890235459"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="1080,527 1080,548"/>
+<polygon fill="#527181" points="1080,548 1085.4656815162812,538.4539890235459 1074.5343184837188,538.4539890235459"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="660,506 660,527"/>
+<rect x="40" y="548" width="400" height="144" rx="10" fill="#FFFFFF" stroke="#CBD8DF" stroke-width="1.5"/>
+<text x="56" y="579" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#914400">As-needed medication  /  PRN</text>
+<text x="56" y="610" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Find dose, time and nurse in the MAR.</text>
+<text x="56" y="635" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Check the prior 30 minutes and the</text>
+<text x="56" y="660" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">next 30 for IV or 60 for oral or rectal.</text>
+<rect x="460" y="548" width="400" height="144" rx="10" fill="#FFFFFF" stroke="#CBD8DF" stroke-width="1.5"/>
+<text x="476" y="579" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#914400">Infusion or block</text>
+<text x="476" y="610" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Trace starts, changes and stops.</text>
+<text x="476" y="635" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Check the applicable hourly windows</text>
+<text x="476" y="660" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">and the ongoing assessment schedule.</text>
+<rect x="880" y="548" width="400" height="144" rx="10" fill="#FFFFFF" stroke="#CBD8DF" stroke-width="1.5"/>
+<text x="896" y="579" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#914400">Shift assessment</text>
+<text x="896" y="610" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Check each shift even if the patient</text>
+<text x="896" y="635" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">received no pain medication.</text>
+<text x="896" y="660" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">A quiet MAR still requires review.</text>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="240,713 1080,713"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="240,692 240,713"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="660,692 660,713"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="1080,692 1080,713"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="660,713 660,734"/>
+<polygon fill="#527181" points="660,734 665.465681516281,724.4539890235459 654.534318483719,724.4539890235459"/>
+<rect x="40" y="734" width="1240" height="62" rx="10" fill="#102D43" stroke="none" stroke-width="1.5"/>
+<text x="660" y="774" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#FFFFFF">Open Results Review. What documentation did this check require?</text>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="240,817 1080,817"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="240,817 240,838"/>
+<polygon fill="#527181" points="240,838 245.4656815162811,828.4539890235459 234.5343184837189,828.4539890235459"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="660,817 660,838"/>
+<polygon fill="#527181" points="660,838 665.465681516281,828.4539890235459 654.534318483719,828.4539890235459"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="1080,817 1080,838"/>
+<polygon fill="#527181" points="1080,838 1085.4656815162812,828.4539890235459 1074.5343184837188,828.4539890235459"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="660,796 660,817"/>
+<rect x="40" y="838" width="400" height="141" rx="10" fill="#FFFFFF" stroke="#CBD8DF" stroke-width="1.5"/>
+<text x="56" y="869" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#914400">Positive pre-dose or routine score</text>
+<text x="56" y="900" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Look for location, side, quality,</text>
+<text x="56" y="925" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">both kinds of intervention and</text>
+<text x="56" y="950" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">impact alongside the score.</text>
+<rect x="460" y="838" width="400" height="141" rx="10" fill="#FFFFFF" stroke="#CBD8DF" stroke-width="1.5"/>
+<text x="476" y="869" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#914400">Zero score or follow-up</text>
+<text x="476" y="900" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">A score alone can satisfy the content</text>
+<text x="476" y="925" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">requirement. Check timing separately</text>
+<text x="476" y="950" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">and compare paired scores.</text>
+<rect x="880" y="838" width="400" height="141" rx="10" fill="#FFFFFF" stroke="#CBD8DF" stroke-width="1.5"/>
+<text x="896" y="869" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#914400">Missing assessment</text>
+<text x="896" y="900" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Check downtime or qualifying transfer.</text>
+<text x="896" y="925" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Document an allowed exception as N/A.</text>
+<text x="896" y="950" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Otherwise record the miss.</text>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="240,1000 1080,1000"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="240,979 240,1000"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="660,979 660,1000"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="1080,979 1080,1000"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="660,1000 660,1021"/>
+<polygon fill="#527181" points="660,1021 665.465681516281,1011.4539890235459 654.534318483719,1011.4539890235459"/>
+<rect x="40" y="1021" width="1240" height="62" rx="10" fill="#102D43" stroke="none" stroke-width="1.5"/>
+<text x="660" y="1061" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" fill="#FFFFFF">Record the outcome, who was involved and any explanation. Repeat for each event.</text>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="660,1083 660,1121"/>
+<polygon fill="#527181" points="660,1121 665.465681516281,1111.4539890235458 654.534318483719,1111.4539890235458"/>
+<rect x="40" y="1121" width="1240" height="90" rx="10" fill="#FFFFFF" stroke="#CBD8DF" stroke-width="1.5"/>
+<text x="56" y="1152" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#006B66">Reconcile the monthly worksheet</text>
+<text x="56" y="1183" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Check the assessment and medication totals against their corresponding counts before distributing results.</text>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="345,1232 975,1232"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="345,1232 345,1253"/>
+<polygon fill="#527181" points="345,1253 350.4656815162811,1243.4539890235458 339.5343184837189,1243.4539890235458"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="975,1232 975,1253"/>
+<polygon fill="#527181" points="975,1253 980.465681516281,1243.4539890235458 969.534318483719,1243.4539890235458"/>
+<polyline fill="none" stroke="#527181" stroke-width="2.5" points="660,1211 660,1232"/>
+<rect x="40" y="1253" width="610" height="91" rx="10" fill="#FFFFFF" stroke="#CBD8DF" stroke-width="1.5"/>
+<text x="56" y="1284" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#006B66">Inpatient and performance improvement managers</text>
+<text x="56" y="1315" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Receive the completed flow sheet.</text>
+<rect x="670" y="1253" width="610" height="91" rx="10" fill="#FFFFFF" stroke="#CBD8DF" stroke-width="1.5"/>
+<text x="686" y="1284" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#64408A">Inpatient manager only</text>
+<text x="686" y="1315" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#344F61">Receives the list of missed assessments by nurse.</text>
+<text x="40" y="1404" font-family="Arial, sans-serif" font-size="29" font-weight="700" text-anchor="start" fill="#102D43">About 40 hours per month spent on manual sampling and review</text>
+<text x="40" y="1445" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#344F61">Retrospective estimate. Rules shown reflect this historical audit. MAR = medication administration record.</text>
+</svg>
