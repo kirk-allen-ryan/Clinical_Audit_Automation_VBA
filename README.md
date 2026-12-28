@@ -1,89 +1,147 @@
-# 🚀 Audit.Bot_IP: Transforming Clinical Compliance with Zero-Spend Automation
+# Audit.Bot | Inpatient Pain Documentation
 
-### **Project Goal**
+### Expanding clinical oversight while reducing administrative burden
 
-To eliminate a costly, manual compliance audit process and replace it with a **one-click, zero-spend** automation solution built entirely on ubiquitous organizational tools (Excel VBA & Outlook). The objective was to transform a subjective, labor-intensive sampling method into an objective, data-driven system that is **shareable and scalable** across the enterprise.
+A nursing manager asked me to replace a labor-intensive, sampling-based audit with a review of every eligible record.
 
----
+My first solution gave her a much bigger table to scroll through.
 
-### **The Problem: A Costly, Ineffective Audit**
+**I'd moved the work. I hadn't finished the job.**
 
-For years, the Inpatient Pain Audit was a painfully manual exercise that consumed **1-2 hours per day** of expensive Registered Nurse Manager/Charge time.
+We redesigned the review experience around one clinical event at a time. I developed the application using 32-bit Microsoft Excel, VBA and Outlook, with software the hospital already owned.
 
-* **High Labor Cost & Tension:** RNs were forced into a tedious "stare-and-compare" exercise on sampled charts. This process created tension when high-performing staff received low "grades" simply due to **bad luck** in the small, non-representative sampling.
-* **No Denominator:** The sampling method provided no denominator information considered whatsoever, meaning the only information generated was a sampling-rate which is ultimately luck of the draw.
-* **Data Gaps:** The raw data lives in multiple tables that are not completely mapped to Business Objects, so valuable field data is out of bounds.
-* How do we evolve from this?
+## The Results
 
-  <img width="700" height="600" alt="image" src="https://github.com/user-attachments/assets/0cd8986b-bbd2-412b-a7ca-3be88c8a8e9a" />
+| Monthly Audit | Original Process | Automated Process |
+|---|---|---|
+| Coverage | Two patients per day | Entire eligible population in the available extract |
+| Manual audit workload | Approximately 40 hours | Automated exception detection |
+| Processing time | Included in manual review | Approximately 60 seconds |
+| Management review | Included in manual review | Less than one hour |
+| Additional software expenditure | — | $0 |
 
----
+*These figures reflect my observations during operation. Automated processing time excludes data acquisition and subsequent human review.*
 
-### **The Solution: Intelligent Automation for Maximum ROI**
+## One Dose. Two Findings. Can We Trust Both?
 
-<img width="1466" height="515" alt="image" src="https://github.com/user-attachments/assets/18ef0258-fa1a-4fcf-b6aa-c1e7bebee23a" />
+[![Clinical audit example](docs/case.svg)](docs/case.md)
 
----
+The next recorded pain score was **106 minutes late**. It was also higher.
 
+The application flagged both findings.
 
-The `Audit.Bot_IP` workflow and synchronized file-cluster was engineered to solve a **"thorny problem"** of complex, conditional logic by automating hundreds of processing steps and transforms, delivering several key organizational wins:
+But could a pain assessment recorded three hours after medication administration establish whether the patient experienced relief in the intervening period?
 
-#### 1. Zero New Software Spend, Maximum ROI
-The entire solution leverages **existing Microsoft Office licenses** (Excel VBA and Outlook), proving that **ubiquitous tools** can be up-purposed to solve complex business problems with **zero new software expenditure**.
+That distinction illustrates why preserving independent clinical judgment was a fundamental design requirement.
 
-#### 2. Comprehensive, Objective Audit
-The process eliminates the uncertainty of sampling by handling all available records, providing a complete, objective **denominator** for compliance metrics. This allows management to focus on systemic issues rather than individual staff performance based on chance.
+The reviewing manager could investigate, comment on or override either finding independently.
 
-#### 3. Enterprise-Ready Distribution & User Onboarding
-The solution was designed to be **clone-to-own** by any analyst at any site:
-
-* **Simple Admin Setup:** A site admin only needs to download the folder structure and run an install script to verify their **individual root path**.
-* **Secure User Onboarding (VBA "2FA"):** Invited users confirmed their corporate email address by running a user-install script embedded in their invite file. This automatically:
-    * Set up their standardized folder structure.
-    * Populated a hidden form with their path information.
-    * Returned this information to the admin **via Outlook (behind the scenes)**—a "poor-man's Excel/VBA 2FA" for path verification.
-* **User Experience:** Users received a desktop shortcut to a **Link Manager** file, which provided an organized, one-click directory of all program files received, sorted by status (in progress, vs. approved-returned).
-
-
-<img width="1215" height="352" alt="image" src="https://github.com/user-attachments/assets/8c8cffb3-ba20-4027-ac91-ecb46ce5da91" />
-
+**[Explore the clinical case](docs/case.md)** · **[Follow the 106 minutes](docs/timing.md)** · **[Watch the demonstration](https://youtu.be/sbzO43XegmI)**
 
 ---
 
-### **Core Technical Achievements**
+## The Engineering Problem
 
-The **[Audit\_Logic.vba](https://github.com/kirk-allen-ryan/Clinical_Audit_Automation_VBA/blob/main/Audit_Logic.vba)** script demonstrates expertise in advanced Excel manipulation and algorithmic problem-solving:
+Clinical observations recorded in an electronic medical record frequently lack the explicit relationships necessary to evaluate compliance retrospectively.
 
-* **Algorithmic Scale & Conditional Logic:** The script automates a manual process that involves hundreds of processing steps and transforms. This is powered by approximately **60 unique, multi-level formulas** which collectively evaluate over **440,000 gross conditional logic arguments** per audit run. This volume of conditional calculation is necessary to ensure every event is correctly classified and flagged against 18 separate clinical policy rules.
-  
+A single pain assessment might consist of numerous independently documented observations. That same assessment might satisfy a follow-up obligation for one medication administration while establishing the baseline for another.
+
+The application had to reconstruct those relationships, establish temporal context, evaluate conditional documentation requirements and identify exceptions across multiple concurrent clinical workflows.
+
+And it had to accomplish this within the memory and computational constraints of 32-bit Microsoft Office.
+
+[Explore the analytical engine and engineering decisions](docs/engineering.md)
+
+## The Customer Problem
+
+Expanding surveillance creates its own administrative obligations.
+
+More records. More findings. More investigations. More correspondence. More files. More opportunities for error.
+
+My customer was a nursing manager with responsibilities extending well beyond quality assurance. Every unnecessary interaction with my application represented time and attention unavailable for something else.
+
+I expanded the scope of the project to encompass the entire audit lifecycle.
+
+- Partner registration and automated onboarding
+- Data preparation and eligibility management
+- Clinical event reconstruction
+- Automated exception detection
+- Interactive supervisory review
+- Independent overrides and commentary
+- Work-in-progress preservation
+- Document distribution and tracking
+- Approval, archival and longitudinal reporting
+
+The objective became simple enough to articulate.
+
+**Expand the scrutiny. Reduce the burden. Preserve clinical judgment.**
+
+[Compare the original and automated workflows](docs/workflows.md)
+
+[Explore the distributed application and customer experience](docs/partnership.md)
+
 ---
-<img width="951" height="540" alt="image" src="https://github.com/user-attachments/assets/52fe199a-affc-4c41-9e61-e407e0e6510f" />
+
+## Under the Covers
+
+The surviving demonstration workbooks provide an opportunity to examine the implementation in considerable detail.
+
+| Sample Data | Records |
+|---|---:|
+| Raw assessment documentation | 2,469 |
+| Reconstructed scored assessments | 641 |
+| Eligible PRN medication administrations | 93 |
+| Selected infusion markers | 28 |
+| Combined clinical timeline | 762 |
+| Distinct events selected for review | 114 |
+| Individual exception categories populated | 140 |
+
+Twenty-six events generated findings in two categories.
+
+A retrospective reconciliation confirmed that all 114 selected events matched the corresponding review workbook records across five transferred fields.
+
+[Examine the calculation trace](docs/column-trace.svg)
+
+[Follow a single timing exception through all 22 decision columns](docs/timing-flow.svg)
+
+[Review the evidence, limitations and retrospective findings](docs/evidence.md)
 
 ---
 
-* **Dynamic Sequencing Logic:** Implements thousands of arguments in logical formulas to sequence events, where a single record can simultaneously serve as a *Pre-PRN assessment* for one event and a *Follow-up assessment* for the previous Medication event.
-* **Complex Conditional Rules:** The quantitative value of the pain score itself controls the prerequisites for assessment completeness (Partial vs. Complete).
-* **Process Automation:** Automates the voluminous calculations, flag application, and distribution of flagged records back to a trusted user for manual review and final disposition - converting raw, context-free EMR table data like this...
+## Technology
+
+- Microsoft Excel — 32-bit
+- Visual Basic for Applications (VBA)
+- Microsoft Outlook automation
+- SAP / SQL data acquisition
+- Electronic health record data modeling
+- Temporal event reconstruction
+- Conditional rules and exception processing
+- Distributed document and workflow management
+
+## Original Artifacts
+
+| Artifact | Description |
+|---|---|
+| [Audit Logic](Audit_Logic.vba) | Principal VBA orchestration and calculation logic |
+| [Sample EMR Extract](Sample_Raw_EMR_Data.xlsx) | Demonstration source data |
+| [Calculation Workbook](Sample_Pain_Audit_Calculation_Workbook_UNLOCKED.xlsm) | Intermediate transformations, formulas and decision logic |
+| [Review Application](Sample_Audit_Review_File_UNLOCKED.xlsm) | Supervisory interface and embedded workflow procedures |
+| [Original Audit Instructions](Pain_Management_Audit_Instructions.md) | Historical manual audit requirements |
+
+## About This Repository
+
+This repository is a retrospective engineering case study documenting a clinical workflow automation application that I developed and implemented during my tenure in clinical informatics.
+
+The surviving artifacts represent portions of the original implementation. Some production components are unavailable, and selected functions have been disabled in the demonstration workbooks.
+
+The accompanying documentation distinguishes observable implementation details from historical recollections and identifies opportunities for improvement discovered during retrospective examination.
+
+These materials are provided for professional and technical evaluation. They have not been validated for contemporary clinical use.
 
 ---
-  
 
-<img width="1360" height="350" alt="image" src="https://github.com/user-attachments/assets/705f17fe-15f7-49c4-a924-238914dae232" />
-
----
-
-
-...into context-rich, **[plain-English clinical flagging](https://github.com/kirk-allen-ryan/Clinical_Audit_Automation_VBA/blob/main/Sample_Audit_Review_File_UNLOCKED.xlsm)** to help stakeholders deliver continuous improvement.
-
----
-
-<img width="450" height="225" alt="image" src="https://github.com/user-attachments/assets/5e9f52fd-199a-47b1-9435-df1532b3f48d" />
-
----
-
-<img width="476" height="173" alt="image" src="https://github.com/user-attachments/assets/b7866205-9564-4621-8ed8-45e2d4a4df8c" />
-
-
+*Part of The Capable Lieutenant — a collection of engineering decisions, customer problems and practical solutions from a career in healthcare.*
 
 **[Watch quick demo on YouTube](https://youtu.be/sbzO43XegmI)** 
 
