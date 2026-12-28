@@ -143,6 +143,6 @@ These materials are provided for professional and technical evaluation. They hav
 
 *Part of The Capable Lieutenant — a collection of engineering decisions, customer problems and practical solutions from a career in healthcare.*
 
-**[Watch quick demo on YouTube](https://youtu.be/sbzO43XegmI)** 
+ 
 
 
