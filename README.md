@@ -36,7 +36,7 @@ That distinction illustrates why preserving independent clinical judgment was a 
 
 The reviewing manager could investigate, comment on or override either finding independently.
 
-**[Explore the clinical case](docs/case.md)** · **[Follow the 106 minutes](docs/timing.md)** · **[Watch the demonstration](https://youtu.be/sbzO43XegmI)**
+**[Explore the clinical case](docs/case.md)** · **[Follow the 106 minutes](docs/timing.md)** 
 
 ---
 
